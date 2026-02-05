@@ -13,6 +13,8 @@ This repository is a curated index of my bioinformatics work across whole genome
 - E. coli O157:H7 WGS: alignment, variant calling, annotation, and AMR/virulence screening
 - Goat Gut Microbiome: QIIME2/PICRUSt2 analysis with diversity and functional profiling
 - H. pylori Pan-GWAS: Roary + Pyseer with Manhattan plots and rarefaction curves
+- NDV WGS: mapping, coverage, SNP calling, and phylogenetic-ready outputs
+- Human Faili Kurds mtDNA: public SRA-based mtDNA variant analysis and reporting
 
 ## Project Index
 - [WGS and Pathogen Genomics](projects/wgs.md)

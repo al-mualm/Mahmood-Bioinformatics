@@ -13,6 +13,11 @@ Population-scale variant analysis, allele frequency comparisons, and integration
   - Tissue-specific regulatory effects
   - Expression impact tables
 
+- Human Population Genetics (Y-STR and mtDNA)
+  - mtDNA HVI variant analysis from public SRA data
+  - Summary tables and reproducible reporting
+  - Public data: PRJNA1182475 (SRR31237725, SRR31237726, SRR31237723, SRR31237724)
+
 ## Typical Workflow
 - Variant harmonization and filtering
 - Statistical summary and comparison

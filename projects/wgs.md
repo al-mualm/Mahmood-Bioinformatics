@@ -27,6 +27,7 @@ End-to-end whole genome sequencing analysis for plants, bacteria, and viruses, f
   - Mapping, depth and coverage statistics, SNP identification
   - Phylogenetic tree construction
   - Genome visualization and client-ready figures
+  - Public data: PRJNA1395063 (SRR36622832, SRR36622833)
 
 - Cytomegalovirus (CMV) Genome Analysis
   - QC, trimming, alignment, variant calling
