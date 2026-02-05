@@ -1,6 +1,6 @@
 # Mahmood Al-Mualm - Bioinformatics Portfolio
 
-This repository is a curated index of my bioinformatics work across whole genome sequencing, microbial genomics, metagenomics, GWAS, and computational pipelines. It is designed for quick review by supervisors and collaborators, with links to project summaries and methods.
+This repository is a curated index of my bioinformatics work across whole genome sequencing, microbial genomics, metagenomics, GWAS, and computational pipelines. It is designed for quick review by collaborators, with links to project summaries and methods.
 
 ## Research Focus
 - Pathogen and host genomics (WGS, variant analysis, phylogeny)
