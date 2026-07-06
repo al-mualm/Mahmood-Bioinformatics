@@ -1,0 +1,41 @@
+<svg width="1200" height="170" viewBox="0 0 1200 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Animated footer wave</title>
+  <desc id="desc">Animated footer wave for a GitHub profile README.</desc>
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset=".52" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <style>
+      .spark { animation: spark 3.2s ease-in-out infinite; }
+      .spark:nth-of-type(2) { animation-delay: .5s; }
+      .spark:nth-of-type(3) { animation-delay: 1s; }
+      .spark:nth-of-type(4) { animation-delay: 1.5s; }
+      @keyframes spark {
+        0%, 100% { opacity: .25; transform: translateY(0); }
+        50% { opacity: 1; transform: translateY(-8px); }
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="170" rx="22" fill="#f8fafc"/>
+  <path d="M0 76 C166 40 272 116 434 78 C610 37 726 95 900 66 C1040 43 1120 56 1200 84 L1200 170 L0 170 Z" fill="url(#footerBg)" opacity=".76">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0 76 C166 40 272 116 434 78 C610 37 726 95 900 66 C1040 43 1120 56 1200 84 L1200 170 L0 170 Z;
+              M0 90 C166 124 290 46 442 82 C610 120 730 40 902 84 C1038 118 1122 94 1200 64 L1200 170 L0 170 Z;
+              M0 76 C166 40 272 116 434 78 C610 37 726 95 900 66 C1040 43 1120 56 1200 84 L1200 170 L0 170 Z"/>
+  </path>
+  <path d="M0 110 C132 76 260 70 402 106 C600 156 752 86 908 108 C1050 128 1128 119 1200 95 L1200 170 L0 170 Z" fill="#0f172a" opacity=".9">
+    <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+      values="M0 110 C132 76 260 70 402 106 C600 156 752 86 908 108 C1050 128 1128 119 1200 95 L1200 170 L0 170 Z;
+              M0 96 C150 134 284 120 420 92 C608 54 744 134 914 101 C1054 73 1130 74 1200 112 L1200 170 L0 170 Z;
+              M0 110 C132 76 260 70 402 106 C600 156 752 86 908 108 C1050 128 1128 119 1200 95 L1200 170 L0 170 Z"/>
+  </path>
+  <g transform="translate(430 42)">
+    <circle class="spark" cx="0" cy="0" r="5" fill="#14b8a6"/>
+    <circle class="spark" cx="112" cy="-10" r="5" fill="#f59e0b"/>
+    <circle class="spark" cx="232" cy="2" r="5" fill="#38bdf8"/>
+    <circle class="spark" cx="338" cy="-8" r="5" fill="#8b5cf6"/>
+  </g>
+  <text x="600" y="64" text-anchor="middle" fill="#0f172a" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="850">Open to genomics collaboration, reproducible analysis, and scientific reporting</text>
+</svg>

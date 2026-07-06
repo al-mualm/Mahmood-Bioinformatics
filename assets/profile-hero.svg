@@ -1,0 +1,127 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Mahmood Al-Mualm bioinformatics profile banner</title>
+  <desc id="desc">Animated GitHub profile banner with waves, moving particles, and genomics workflow labels.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.42" stop-color="#123d4a"/>
+      <stop offset="0.74" stop-color="#3b2f63"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="waveA" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.88"/>
+      <stop offset="0.5" stop-color="#f59e0b" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="waveB" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0.42"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .float-one { animation: floatOne 7s ease-in-out infinite; }
+      .float-two { animation: floatTwo 8s ease-in-out infinite; }
+      .pulse { animation: pulse 2.8s ease-in-out infinite; transform-origin: center; }
+      .scan { animation: scan 5s linear infinite; }
+      .orbit { animation: orbit 16s linear infinite; transform-origin: 932px 176px; }
+      @keyframes floatOne {
+        0%, 100% { transform: translate3d(0, 0, 0); }
+        50% { transform: translate3d(24px, -16px, 0); }
+      }
+      @keyframes floatTwo {
+        0%, 100% { transform: translate3d(0, 0, 0); }
+        50% { transform: translate3d(-18px, 18px, 0); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: .38; transform: scale(.92); }
+        50% { opacity: 1; transform: scale(1.08); }
+      }
+      @keyframes scan {
+        0% { transform: translateX(-220px); opacity: 0; }
+        15%, 80% { opacity: .72; }
+        100% { transform: translateX(760px); opacity: 0; }
+      }
+      @keyframes orbit {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+
+  <circle class="float-one" cx="132" cy="80" r="72" fill="#14b8a6" fill-opacity="0.16"/>
+  <circle class="float-two" cx="1084" cy="74" r="98" fill="#f59e0b" fill-opacity="0.13"/>
+  <circle class="float-one" cx="1030" cy="285" r="70" fill="#8b5cf6" fill-opacity="0.16"/>
+  <circle class="float-two" cx="156" cy="292" r="52" fill="#38bdf8" fill-opacity="0.14"/>
+
+  <path opacity="0.68" d="M0 248 C160 204 255 302 415 250 C575 198 692 288 852 238 C1006 190 1096 232 1200 206 L1200 360 L0 360 Z" fill="url(#waveB)">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 248 C160 204 255 302 415 250 C575 198 692 288 852 238 C1006 190 1096 232 1200 206 L1200 360 L0 360 Z;
+              M0 230 C160 282 260 204 420 250 C575 296 710 204 858 254 C1014 306 1115 210 1200 238 L1200 360 L0 360 Z;
+              M0 248 C160 204 255 302 415 250 C575 198 692 288 852 238 C1006 190 1096 232 1200 206 L1200 360 L0 360 Z"/>
+  </path>
+  <path opacity="0.9" d="M0 270 C155 235 274 236 421 264 C578 294 733 318 897 268 C1036 226 1134 240 1200 258 L1200 360 L0 360 Z" fill="url(#waveA)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0 270 C155 235 274 236 421 264 C578 294 733 318 897 268 C1036 226 1134 240 1200 258 L1200 360 L0 360 Z;
+              M0 258 C156 296 276 288 432 250 C590 212 742 232 900 280 C1038 320 1136 276 1200 244 L1200 360 L0 360 Z;
+              M0 270 C155 235 274 236 421 264 C578 294 733 318 897 268 C1036 226 1134 240 1200 258 L1200 360 L0 360 Z"/>
+  </path>
+
+  <g transform="translate(770 68)" opacity="0.92">
+    <path d="M42 14 C122 70 122 166 42 222" stroke="#f8fafc" stroke-opacity="0.72" stroke-width="4" stroke-linecap="round"/>
+    <path d="M164 14 C84 70 84 166 164 222" stroke="#f8fafc" stroke-opacity="0.72" stroke-width="4" stroke-linecap="round"/>
+    <g class="scan">
+      <rect x="26" y="0" width="5" height="238" rx="2.5" fill="#f59e0b"/>
+    </g>
+    <g stroke="#f8fafc" stroke-opacity="0.42" stroke-width="3">
+      <line x1="61" y1="42" x2="145" y2="42"/>
+      <line x1="48" y1="82" x2="158" y2="82"/>
+      <line x1="48" y1="122" x2="158" y2="122"/>
+      <line x1="61" y1="162" x2="145" y2="162"/>
+      <line x1="82" y1="202" x2="124" y2="202"/>
+    </g>
+    <circle class="pulse" cx="42" cy="14" r="7" fill="#14b8a6"/>
+    <circle class="pulse" cx="164" cy="14" r="7" fill="#f59e0b" style="animation-delay:.2s"/>
+    <circle class="pulse" cx="54" cy="118" r="7" fill="#38bdf8" style="animation-delay:.4s"/>
+    <circle class="pulse" cx="152" cy="118" r="7" fill="#8b5cf6" style="animation-delay:.6s"/>
+    <circle class="pulse" cx="42" cy="222" r="7" fill="#22c55e" style="animation-delay:.8s"/>
+    <circle class="pulse" cx="164" cy="222" r="7" fill="#fb7185" style="animation-delay:1s"/>
+  </g>
+
+  <g class="orbit" opacity="0.92">
+    <circle cx="932" cy="176" r="118" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2" stroke-dasharray="8 12"/>
+    <circle cx="1050" cy="176" r="6" fill="#f59e0b" filter="url(#softGlow)"/>
+  </g>
+
+  <g transform="translate(72 78)">
+    <text x="0" y="0" fill="#e2e8f0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">BIOINFORMATICS PORTFOLIO</text>
+    <text x="0" y="74" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="56" font-weight="800">Mahmood Al-Mualm</text>
+    <text x="2" y="115" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600">Genomics | Reproducible Pipelines | Scientific Reporting</text>
+  </g>
+
+  <g transform="translate(76 225)">
+    <rect x="0" y="0" width="132" height="34" rx="17" fill="#0f766e"/>
+    <rect x="148" y="0" width="150" height="34" rx="17" fill="#7c3aed"/>
+    <rect x="314" y="0" width="112" height="34" rx="17" fill="#f59e0b"/>
+    <rect x="442" y="0" width="150" height="34" rx="17" fill="#0369a1"/>
+    <text x="25" y="23" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">WGS</text>
+    <text x="181" y="23" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">Microbiome</text>
+    <text x="350" y="23" fill="#111827" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">GWAS</text>
+    <text x="472" y="23" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">AMR</text>
+  </g>
+
+  <g opacity="0.86">
+    <text x="75" y="319" fill="#e5e7eb" font-family="JetBrains Mono, SFMono-Regular, Consolas, monospace" font-size="15">FASTQ -> QC -> Align/Assemble -> Annotate -> Figures -> Reports</text>
+  </g>
+</svg>
